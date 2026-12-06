@@ -7,20 +7,21 @@ Website for JCW Solutions (a trading name of JCW Digital Ltd), served by GitHub 
 | Path | What it is |
 | --- | --- |
 | `index.html`, `freeday/`, `privacy/`, `404.html` | The built pages GitHub Pages serves. Don't edit these by hand. |
-| `assets/` | Shared stylesheet, Freeday icon and app screenshots (JPEG, light and dark). |
+| `assets/` | Stylesheet, favicon, Freeday icon and app screenshots (JPEG, light and dark). |
 | `source/pages/` | Page templates. Edit these. |
 | `source/config.py` | Details used on several pages: company name, number, registered office, emails, policy date. |
 | `source/build.py` | Builds the pages from the templates into the repository root. |
 
-## Brand
+## Design
 
-The site follows the JCW Solutions brand guidelines v1.0 (November 2026):
+Since December 2026 the site uses a quiet, system-native look (`assets/site.css`):
 
-- Colours: Ink #111A2B, Paper #F5F1E8, Copper #C65D3B (accent only: the full stop, labels, link underlines), Mist #E7E1D4, Stone #6B7280, Sage #7E9A8C. Small copper text uses #A84B2E so it passes WCAG AA on Paper.
-- Type: Instrument Serif for headlines (italic for emphasis), Inter for body and labels. Both are self-hosted in `assets/fonts/` under the SIL Open Font License (licences alongside).
-- Logo: the J tile with the copper full stop (`assets/jcw-mark.svg`, also the favicon) beside "JCW *Solutions*".
+- Type: the device's own system font (San Francisco on Apple devices), no web fonts.
+- Colours: white and light grey (#F5F5F7) sections with near-black text (#1D1D1F) and one blue for links and buttons; black and dark grey in dark mode.
+- Components: grouped lists in the style of iOS Settings, plain tiles, a "where your data lives" breakdown card, a scrolling screenshot gallery, and expandable FAQs.
+- No JavaScript, cookies or third-party requests.
 - Voice: first person ("I") on consultancy pages; "we" in legal pages, where the company is speaking.
-- Freeday pages keep the app's green (#0B7A53 / #3DDC97) for product accents.
+- The Freeday icon in `assets/` comes from the app (`Finances/Assets.xcassets/AppIcon.appiconset`).
 
 ## Updating the site
 
