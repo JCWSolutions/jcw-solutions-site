@@ -31,7 +31,7 @@ Since December 2026 the site uses a quiet, system-native look (`assets/site.css`
 
 ## Screenshots
 
-The Freeday screenshots in `assets/shots/` come from the app's demo mode (fictional data). The `ci/site-screenshots` branch in the `freeday-financekit` repo builds the app on a GitHub macOS runner and commits fresh screenshots to its `site-screenshots-output` branch. Convert them to 600×1304 JPEG (`sips -z 1304 600 -s format jpeg -s formatOptions 68`) and replace the files in `assets/shots/`. The November 2026 set, for the app's redesign in build 47, was taken from the iPhone simulator in demo mode.
+The Freeday screenshots in `assets/shots/` come from the app's demo mode (fictional data). The `ci/site-screenshots` branch in the `freeday-financekit` repo builds the app on a GitHub macOS runner and commits fresh screenshots to its `site-screenshots-output` branch. Convert them to 600×1304 JPEG (`sips -z 1304 600 -s format jpeg -s formatOptions 68`) and replace the files in `assets/shots/`. The December 2026 set is from release/2.5 (build 50), taken by the CI run in demo mode.
 
 ## Hosting
 
