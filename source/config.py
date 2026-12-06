@@ -43,6 +43,6 @@ FACTS = {
     "SUPPORT_RESPONSE": "3 working days",
     "HOST": "GitHub Pages, provided by GitHub, Inc.",
     "ENQUIRY_RETENTION": "12 months",
-    "INAPP_DELETE": "with Settings → Data → Delete all my data",
+    "INAPP_DELETE": "with Settings → Manage your data → Delete all my data",
     "CHILDREN": "Freeday is intended for people aged 18 and over and is not directed at children.",
 }

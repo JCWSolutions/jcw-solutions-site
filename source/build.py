@@ -20,6 +20,8 @@ PAGES = [
      "Freeday is a privacy-conscious personal finance app for iPhone and iPad from JCW Digital Ltd (JCW Solutions), built around reliable financial records that stay under your control.", "freeday"),
     ("freeday-privacy.html", "freeday/privacy/index.html", "Freeday Privacy Policy — JCW Solutions",
      "How the Freeday app handles your financial data, including data shared from Apple Wallet through FinanceKit.", "freeday"),
+    ("freeday-terms.html", "freeday/terms/index.html", "Freeday Terms of Use — JCW Solutions",
+     "The terms for using the Freeday app from JCW Digital Ltd.", "freeday"),
     ("freeday-support.html", "freeday/support/index.html", "Freeday Support — JCW Solutions",
      "Get help with Freeday, manage the data you share, and contact support.", "freeday"),
     ("site-privacy.html", "privacy/index.html", "Website Privacy Notice — JCW Solutions",
@@ -54,6 +56,7 @@ def footer():
     <div><h4>Freeday</h4><ul>
       <li><a href="/freeday/">Overview</a></li>
       <li><a href="/freeday/privacy/">Privacy policy</a></li>
+      <li><a href="/freeday/terms/">Terms of use</a></li>
       <li><a href="/freeday/support/">Support</a></li>
     </ul></div>
     <div><h4>Company</h4><ul>

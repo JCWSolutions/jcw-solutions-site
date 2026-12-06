@@ -28,7 +28,7 @@
 <article class="doc">
   <p class="eyebrow">Freeday</p>
   <h1>Freeday Privacy Policy</h1>
-  <p class="meta">Last updated: 6 December 2026 · Applies to the Freeday app on all your devices</p>
+  <p class="meta">Last updated: 6 December 2026 · Applies to Freeday for iPhone and iPad</p>
 
   <div class="glance" aria-label="The short version">
     <div class="glance-head"><h3>The short version</h3><span>Details below</span></div>
@@ -72,9 +72,8 @@
   <p><strong>What you add, import or connect:</strong> your budget, accounts and balances, debts, payslips, goals, life plans and settings, and the transactions you import or connect.</p>
   <ul>
     <li><strong>On your devices.</strong> This data is protected by Apple's data protection, so it's encrypted while your device is locked.</li>
-    <li><strong>In iCloud.</strong> If you're signed in to iCloud, it syncs through your <strong>private iCloud database</strong>, which only your Apple Account can read, so your iPhone, iPad and Mac each keep a full copy. This is held by Apple under your Apple Account.</li>
-    <li><strong>In widgets, and on Apple Watch where available.</strong> Widgets show headline figures such as totals and bills due soon, never transactions; if Freeday is available on your Apple Watch, it shows the same figures from your iPhone. You can hide amounts in widgets in Settings → Privacy.</li>
-    <li><strong>Notion, if you choose it.</strong> Freeday can keep your records in your own Notion workspace instead of on your device. If you choose this, your records are written to Notion directly from your device (section 4).</li>
+    <li><strong>In iCloud.</strong> If you're signed in to iCloud, it syncs through your <strong>private iCloud database</strong>, which only your Apple Account can read, so your iPhone and iPad each keep a full copy. Freeday syncs whenever it opens. While it's closed, iOS may wake it now and then to sync with iCloud, check a Google Sheet you've linked and Apple Wallet, and refresh widgets and reminders. This all happens on your device, exactly as when the app is open. This is held by Apple under your Apple Account.</li>
+    <li><strong>In widgets.</strong> Widgets show headline figures such as totals and bills due soon, never transactions. You can hide amounts in widgets in Settings → Privacy and Face ID.</li>
     <li><strong>No copy on our servers.</strong> We don't receive a copy of your financial records, and we can't see them.</li>
   </ul>
 
@@ -82,7 +81,7 @@
   <p>If you connect Apple Wallet, iOS asks your permission and you choose which accounts Freeday can read. Freeday reads their balances and transactions on your iPhone to show your spending, bills, budget, net worth and progress. Freeday can't move money from these accounts. This data:</p>
   <ul>
     <li>is processed on your iPhone;</li>
-    <li>is stored as described in section 2: on your devices and in your private iCloud or, if you've chosen to keep your records in your own Notion workspace, in Notion;</li>
+    <li>is stored as described in section 2, on your devices and in your private iCloud;</li>
     <li>is never sent to us or anyone else as transactions, balances or account details;</li>
     <li>is never used for advertising, marketing or credit decisions, and is never sold.</li>
   </ul>
@@ -92,15 +91,11 @@
   <h2 id="connections">4. Connections you choose</h2>
   <p>Freeday can connect to services you choose. When you do, Freeday talks to that service directly from your device. We don't sit in the middle and we don't receive a copy. These are:</p>
   <ul>
-    <li><strong>Notion</strong>, if you choose to keep your records in your own Notion workspace;</li>
-    <li><strong>Trading 212</strong>, to show your investments and, if you choose, to buy or sell through your own Trading 212 account (see below);</li>
+    <li><strong>Trading 212</strong>, with a read-only key you add, to show your investments and keep their value in your net worth;</li>
     <li><strong>a Google Sheet</strong> you link;</li>
-    <li><strong>statement files</strong> you import, such as your bank's CSV export;</li>
-    <li><strong>your own Freeday server</strong>, if you run one.</li>
+    <li><strong>statement files</strong> you import, such as your bank's CSV export.</li>
   </ul>
-  <p>Each service's own privacy policy applies to what you send it. Keys you enter (Notion, Trading 212) are kept in iCloud Keychain, which Apple encrypts end to end, so your other devices signed in to your Apple Account have them too. We can't see them.</p>
-  <p><strong>Buying and selling through Trading 212.</strong> If you've connected Trading 212 with a key that allows trading, you can place an order from Freeday. You review the order and confirm it with Face ID or Touch ID, and Freeday then sends it once, directly from your device to Trading 212 using your key. We don't see or receive your orders. Trading 212 carries out the order under its own terms. Freeday doesn't give investment advice or recommend what to buy or sell.</p>
-  <p><strong>Charts on TradingView.</strong> If you choose to open a holding's chart on TradingView, Freeday opens TradingView's website in your browser with that ticker symbol. TradingView's own privacy policy applies there.</p>
+  <p>Each service's own privacy policy applies to what you send it. A Trading 212 key is kept in iCloud Keychain, which Apple encrypts end to end, so your other devices signed in to your Apple Account have it too, and it's only ever sent to Trading 212. We can't see it. Freeday can't place investment orders, make payments or move money through any service you connect.</p>
   <p><strong>Price history.</strong> To chart your investments, Freeday downloads public daily prices from Yahoo Finance. The request contains only the ticker symbol, never your holdings, amounts or anything about you. Prices are kept on your device.</p>
 
   <h2 id="assistant">5. Dawn, the AI coach</h2>
@@ -109,12 +104,12 @@
     <li><strong>Dawn answers on our server first.</strong> Dawn is a language model we run on our own server in the United Kingdom. When you ask it something, it receives only:
       <ul>
         <li>your question and your last few messages in the conversation;</li>
-        <li>a short summary of figures Freeday has already worked out, such as your net worth, savings rate, FI number and date, debt total, this month's spending against your budget, the plans you've added in Life planner (name, year and cost) and Freeday's current suggestions for you;</li>
+        <li>a short summary of figures Freeday has already worked out, such as your net worth, savings rate, freedom number, your Freeday (as a date and a likely range), debt total, this month's spending against your budget, the plans you've added in Life planner (name, year and cost) and Freeday's current suggestions for you;</li>
+        <li>a few lines about your month, worked out from your statements: how this month is moving your Freeday, your usual month (money in, spent and kept, on average) and a one-line summary of last month, including the few spending categories, such as Groceries, that changed most;</li>
         <li>a text summary of anything you attach to a question (see below).</li>
       </ul>
-      It never receives your transactions, merchant names or account details. Its totals include Apple Wallet spending only if you've switched that on (section 3).</li>
+      It never receives your transactions, merchant names or account details. Its spending and income figures include Apple Wallet data only if you've switched that on (section 3).</li>
     <li><strong>Apple's on-device model is the fallback.</strong> If our server can't be reached, or you've used today's questions, a device with Apple Intelligence answers on the device instead, and nothing leaves it.</li>
-    <li><strong>Your own server:</strong> if you choose to use one, the same information goes only to that server.</li>
   </ul>
   <p>Requests are tied only to a random key for your installation, not to you, your name or your Apple Account. We don't store your questions, answers or figures. They aren't used to train any AI model, and no other company's AI receives them. Each installation can ask 30 questions a day.</p>
   <p>Dawn's server checks the figures in each answer before you see it. If it removes a sentence, it keeps that sentence for quality checks with every digit masked, and nothing about who asked.</p>
@@ -127,21 +122,21 @@
   <p>You see the summary before sending and can edit or remove it. The file itself never leaves your device, and the same applies to photos you take with the camera for Dawn.</p>
   <p>If you ask Dawn by speaking, Apple's speech recognition turns your voice into text. Where your device supports it, this happens on the device; otherwise Apple processes the audio under its own privacy policy. We never receive your voice.</p>
   <h3>Changes Dawn makes</h3>
-  <p>Every change Dawn makes to your records at your request is listed in Settings → Data → Changes made with Dawn. That list is kept on your devices and in your iCloud, not by us.</p>
+  <p>Every change Dawn makes to your records at your request is listed in Settings → Manage your data → Changes made with Dawn. That list is kept on your devices and in your iCloud, not by us.</p>
 
   <h2 id="household">6. Sharing with your household</h2>
-  <p>If you invite a partner, Freeday shares a small record between your two iCloud accounts using Apple's iCloud sharing. It holds only the totals each of you switches on, such as balances or monthly saving, never transactions, in iCloud's encrypted fields. It doesn't go through any Freeday server, and we can't see it. Either of you can stop sharing at any time in More → Household.</p>
+  <p>If you invite a partner, Freeday shares a small record between your two iCloud accounts using Apple's iCloud sharing. It holds only the totals each of you switches on, such as balances or monthly saving, never transactions, in iCloud's encrypted fields. It doesn't go through any Freeday server, and we can't see it. Either of you can stop sharing at any time in Plan → Household.</p>
 
   <h2 id="features">7. Other features that use your data</h2>
   <ul>
-    <li><strong>Face ID and Touch ID.</strong> You can lock Freeday, or just Wealth, with Face ID or Touch ID. Apple handles this on your device; Freeday never sees your face or fingerprint data.</li>
+    <li><strong>Face ID and Touch ID.</strong> In Settings → Privacy and Face ID you can lock Freeday, or just your pay and wealth, with Face ID or Touch ID. Apple handles this on your device; Freeday never sees your face or fingerprint data.</li>
     <li><strong>Reminders.</strong> Reminders for bills, renewals, debt payments and a monthly check-in are scheduled on your device. They show names, never amounts, and aren't sent through us.</li>
-    <li><strong>Your profile.</strong> The name and email you can add on the Account screen, and your Freeday ID, are kept on your devices and in your iCloud so your goals and settings follow you. They aren't sent to us. You don't create an account with us.</li>
-    <li><strong>Feedback.</strong> More → Send feedback opens an email to us in your Mail app. We only receive what you choose to send.</li>
+    <li><strong>Your profile.</strong> The name and email you can choose to add on the Account screen, and your Freeday ID, are kept on your devices and in your iCloud so your goals and settings follow you. They aren't sent to us. You don't create an account with us.</li>
+    <li><strong>Feedback.</strong> Send feedback (tap your picture at the top right) opens an email to us in your Mail app. We only receive what you choose to send.</li>
   </ul>
 
   <h2 id="purchases">8. Purchases</h2>
-  <p>If Freeday offers paid features, such as a Freeday Pro subscription, they are bought through the App Store. Apple handles the payment under its own terms and privacy policy. We don't receive your payment details or your Apple Account details. Freeday checks what you've bought on your device, using Apple's StoreKit.</p>
+  <p>Freeday is free and has no in-app purchases. If we add paid features, they will be sold through the App Store, Apple will handle the payment, and we will update this policy first.</p>
 
   <h2 id="not">9. What we don't do</h2>
   <ul>
@@ -190,7 +185,7 @@
   <p>If you're unhappy with how we've handled your data, please contact us first so we can put it right. You also have the right to complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a> or, if you are in the EEA, to the data protection authority in the country where you live or work.</p>
 
   <h2 id="delete">15. Deleting your data</h2>
-  <p>In Freeday, <strong>Settings → Data → Delete all my data</strong> removes everything Freeday keeps on your device and in your iCloud, and any keys you've added. It doesn't change anything at your bank, in Apple Wallet or in Notion. Deleting the app also removes the data on that device. You can remove Apple Wallet access in your iPhone's Settings. Your hashed installation key on Dawn's server can't be linked to you, and is deleted after 90 days without use.</p>
+  <p>In Freeday, <strong>Settings → Manage your data → Delete all my data</strong> removes everything Freeday keeps on your device and in your iCloud, and any keys you've added. It doesn't change anything at your bank, in Apple Wallet or in Trading 212. Deleting the app also removes the data on that device. You can remove Apple Wallet access in your iPhone's Settings. Your hashed installation key on Dawn's server can't be linked to you, and is deleted after 90 days without use.</p>
 
   <h2 id="children">16. Children</h2>
   <p>Freeday is intended for people aged 18 and over and is not directed at children.</p>
@@ -211,6 +206,7 @@
     <div><h4>Freeday</h4><ul>
       <li><a href="/freeday/">Overview</a></li>
       <li><a href="/freeday/privacy/">Privacy policy</a></li>
+      <li><a href="/freeday/terms/">Terms of use</a></li>
       <li><a href="/freeday/support/">Support</a></li>
     </ul></div>
     <div><h4>Company</h4><ul>
