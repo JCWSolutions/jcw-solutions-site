@@ -6,7 +6,7 @@ Website for JCW Solutions (a trading name of JCW Digital Ltd), served by GitHub 
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `freeday/`, `privacy/`, `404.html` | The built pages GitHub Pages serves. Don't edit these by hand. |
+| `index.html`, `freeday/`, `appealify/`, `privacy/`, `404.html` | The built pages GitHub Pages serves. Don't edit these by hand. |
 | `assets/` | Stylesheet, favicon, Freeday icon and app screenshots (JPEG, light and dark). |
 | `source/pages/` | Page templates. Edit these. |
 | `source/config.py` | Details used on several pages: company name, number, registered office, emails, policy date. |
@@ -32,6 +32,8 @@ Since December 2026 the site uses a quiet, system-native look (`assets/site.css`
 ## Screenshots
 
 The Freeday screenshots in `assets/shots/` come from the app's demo mode (fictional data). The `ci/site-screenshots` branch in the `freeday-financekit` repo builds the app on a GitHub macOS runner and commits fresh screenshots to its `site-screenshots-output` branch. Convert them to 600×1304 JPEG (`sips -z 1304 600 -s format jpeg -s formatOptions 68`) and replace the files in `assets/shots/`. The December 2026 set is from release/2.5 (build 50), taken by the CI run in demo mode.
+
+The Appealify screenshots in `assets/shots/appealify/` were taken in the iOS Simulator with fictional example tickets (December 2026), converted the same way.
 
 ## Hosting
 

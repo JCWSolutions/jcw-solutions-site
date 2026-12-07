@@ -24,18 +24,30 @@ PAGES = [
      "The terms for using the Freeday app from JCW Digital Ltd.", "freeday"),
     ("freeday-support.html", "freeday/support/index.html", "Freeday Support — JCW Solutions",
      "Get help with Freeday, manage the data you share, and contact support.", "freeday"),
+    ("appealify.html", "appealify/index.html", "Appealify — Appeal UK parking tickets, fines and penalties",
+     "Appealify reads your UK parking ticket, fine or penalty, tells you if it's worth appealing, writes the letter and tracks every deadline. From JCW Digital Ltd (JCW Solutions).", "appealify"),
+    ("appealify-privacy.html", "appealify/privacy/index.html", "Appealify Privacy Policy — JCW Solutions",
+     "How the Appealify app handles your tickets and the anonymous results you choose to share.", "appealify"),
+    ("appealify-terms.html", "appealify/terms/index.html", "Appealify Terms of Use — JCW Solutions",
+     "The terms for using the Appealify app from JCW Digital Ltd.", "appealify"),
+    ("appealify-support.html", "appealify/support/index.html", "Appealify Support — JCW Solutions",
+     "Get help with Appealify, purchases and your data, and contact support.", "appealify"),
     ("site-privacy.html", "privacy/index.html", "Website Privacy Notice — JCW Solutions",
      "How the jcw.solutions website handles information about visitors.", "privacy"),
     ("404.html", "404.html", "Page not found — JCW Solutions", "Page not found.", ""),
 ]
 
 NAV = [("services", "/#services", "Consultancy"), ("about", "/#about", "About"),
-       ("freeday", "/freeday/", "Freeday"), ("contact", "/#contact", "Contact")]
+       ("freeday", "/freeday/", "Freeday"),
+       ("appealify", "/appealify/", "Appealify"), ("contact", "/#contact", "Contact")]
+
+
+CURRENT = ' aria-current="page"'
 
 
 def header(active):
     links = "".join(
-        f'<a href="{href}"{" aria-current=\"page\"" if key == active else ""}>{label}</a>'
+        f'<a href="{href}"{CURRENT if key == active else ""}>{label}</a>'
         for key, href, label in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
@@ -59,6 +71,12 @@ def footer():
       <li><a href="/freeday/terms/">Terms of use</a></li>
       <li><a href="/freeday/support/">Support</a></li>
     </ul></div>
+    <div><h4>Appealify</h4><ul>
+      <li><a href="/appealify/">Overview</a></li>
+      <li><a href="/appealify/privacy/">Privacy policy</a></li>
+      <li><a href="/appealify/terms/">Terms of use</a></li>
+      <li><a href="/appealify/support/">Support</a></li>
+    </ul></div>
     <div><h4>Company</h4><ul>
       <li><a href="/#company">Company information</a></li>
       <li><a href="/privacy/">Website privacy</a></li>
@@ -67,7 +85,7 @@ def footer():
   </div>
   <div class="foot-legal">
     <p>Copyright &copy; {year} {C.LEGAL_ENTITY}. JCW Solutions is the trading name of {C.LEGAL_ENTITY}, a private limited company registered in England and Wales, company number <a href="{C.COMPANIES_HOUSE_URL}">{C.COMPANY_NUMBER}</a>. Registered office: {C.REGISTERED_OFFICE}.</p>
-    <p>Apple, iPhone, iPad, Apple Wallet, Apple Intelligence and iCloud are trademarks of Apple Inc. Freeday is not made by or affiliated with Apple.</p>
+    <p>Apple, iPhone, iPad, Apple Wallet, Apple Intelligence and iCloud are trademarks of Apple Inc. Freeday and Appealify are not made by or affiliated with Apple.</p>
   </div>
 </div></footer>'''
 
