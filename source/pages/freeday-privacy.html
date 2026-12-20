@@ -47,6 +47,7 @@
     <li><strong>On your devices.</strong> This data is protected by Apple's data protection, so it's encrypted while your device is locked.</li>
     <li><strong>In iCloud.</strong> If you're signed in to iCloud, it syncs through your <strong>private iCloud database</strong>, which only your Apple Account can read, so your iPhone and iPad each keep a full copy. Freeday syncs whenever it opens. While it's closed, iOS may wake it now and then to sync with iCloud, check a Google Sheet you've linked and Apple Wallet, and refresh widgets and reminders. This all happens on your device, exactly as when the app is open. This is held by Apple under your Apple Account.</li>
     <li><strong>In widgets.</strong> Widgets show headline figures such as totals and bills due soon, never transactions. You can hide amounts in widgets in Settings → Privacy and Face ID.</li>
+    <li><strong>Backups you export.</strong> Settings → Your data → Export all my data saves a backup file, encrypted so only Freeday can open it. It goes wherever you choose to save it, such as Files or iCloud Drive, and never to us.</li>
     <li><strong>No copy on our servers.</strong> We don't receive a copy of your financial records, and we can't see them.</li>
   </ul>
 
@@ -69,7 +70,7 @@
     <li><strong>statement files</strong> you import, such as your bank's CSV export.</li>
   </ul>
   <p>Each service's own privacy policy applies to what you send it. A Trading 212 key is kept in iCloud Keychain, which Apple encrypts end to end, so your other devices signed in to your Apple Account have it too, and it's only ever sent to Trading 212. We can't see it. Freeday can't place investment orders, make payments or move money through any service you connect.</p>
-  <p><strong>Price history.</strong> To chart your investments, Freeday downloads public daily prices from Yahoo Finance. The request contains only the ticker symbol, never your holdings, amounts or anything about you. Prices are kept on your device.</p>
+  <p><strong>Price history.</strong> To chart your investments, Freeday notes each holding's price from Trading 212 once a day while you use the app. Those notes are kept on your device only. Freeday doesn't download prices from anywhere else.</p>
 
   <h2 id="assistant">5. Dawn, the AI coach</h2>
   <p>Dawn answers questions about your goals and your money in plain English, and can change your records when you ask and confirm. Dawn is optional.</p>
@@ -85,7 +86,7 @@
     <li><strong>Apple's on-device model is the fallback.</strong> If our server can't be reached, or you've used today's questions, a device with Apple Intelligence answers on the device instead, and nothing leaves it.</li>
   </ul>
   <p>Requests are tied only to a random key for your installation, not to you, your name or your Apple Account. We don't store your questions, answers or figures. They aren't used to train any AI model, and no other company's AI receives them. Each installation can ask 30 questions a day.</p>
-  <p>Dawn's server checks the figures in each answer before you see it. If it removes a sentence, it keeps that sentence for quality checks with every digit masked, and nothing about who asked.</p>
+  <p>Dawn's server checks the figures in each answer before you see it. If it removes a sentence, it notes only the time and the reason, not the sentence and nothing about who asked.</p>
   <h3>Attachments and voice</h3>
   <p>You can add a photo, screenshot, PDF or bank CSV to a question. Freeday turns it into a short text summary on your device before anything is sent:</p>
   <ul>
@@ -94,6 +95,8 @@
   </ul>
   <p>You see the summary before sending and can edit or remove it. The file itself never leaves your device, and the same applies to photos you take with the camera for Dawn.</p>
   <p>If you ask Dawn by speaking, Apple's speech recognition turns your voice into text. Where your device supports it, this happens on the device; otherwise Apple processes the audio under its own privacy policy. We never receive your voice.</p>
+  <h3>Your chats with Dawn</h3>
+  <p>Your chats are kept so you can go back to them: on your devices and in your own iCloud, never on our server, and we can't read them. Once 30 days have passed since a chat's last message it's hidden, and deleted the next time Freeday opens or refreshes in the background. Photos and files you attached aren't kept, only the summary you saw before sending. Chats aren't included in backups you export. You can delete one chat, or all of them in Settings → Dawn, and Delete all my data removes them too.</p>
   <h3>Changes Dawn makes</h3>
   <p>Every change Dawn makes to your records at your request is listed in Settings → Manage your data → Changes made with Dawn. That list is kept on your devices and in your iCloud, not by us.</p>
 
@@ -126,7 +129,7 @@
     <tbody>
       <tr><td>Answering questions you ask Dawn</td><td>Performance of our contract with you (providing the feature you asked for)</td></tr>
       <tr><td>Keeping a hashed installation key and the day's question count, to apply the daily limit</td><td>Legitimate interests in keeping the service fair and available</td></tr>
-      <tr><td>Keeping sentences removed from Dawn's answers, with digits masked, to improve accuracy</td><td>Legitimate interests in making Dawn's answers correct</td></tr>
+      <tr><td>Noting when and why a sentence was removed from Dawn's answers (not the sentence), to improve accuracy</td><td>Legitimate interests in making Dawn's answers correct</td></tr>
       <tr><td>Replying to support and feedback emails</td><td>Legitimate interests in helping you use Freeday</td></tr>
       <tr><td>Meeting legal obligations</td><td>Legal obligation</td></tr>
     </tbody>
@@ -146,7 +149,7 @@
     <li><strong>Your financial records:</strong> we don't hold them. They stay on your devices, in your iCloud and in services you connect until you delete them.</li>
     <li><strong>Questions to Dawn, figure summaries and attachment summaries:</strong> not stored. They are used to produce the answer and then discarded.</li>
     <li><strong>Your installation key</strong> (stored only as a hash) and the day's question count: deleted after 90 days without use.</li>
-    <li><strong>Sentences removed from Dawn's answers</strong> (digits masked, nothing about who asked): only the most recent 300 are kept, and older ones are deleted as new ones arrive.</li>
+    <li><strong>Notes of sentences removed from Dawn's answers</strong> (the time and the reason only, not the sentence or anything about who asked): only the most recent 300 are kept, and older ones are deleted as new ones arrive.</li>
     <li><strong>Support and feedback emails:</strong> kept for up to 12 months.</li>
   </ul>
 
