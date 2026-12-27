@@ -17,9 +17,9 @@ PAGES = [
     ("home.html", "index.html", "JCW Solutions (JCW Digital Ltd) — Business & technology analysis, and privacy-first apps",
      "JCW Solutions, the trading name of JCW Digital Ltd, helps organisations turn complex business and technology challenges into clear requirements, workable solutions and reliable delivery — and builds privacy-first apps for iPhone.", "home"),
     ("freeday.html", "freeday/index.html", "Freeday — Private personal finance for iPhone and iPad",
-     "Freeday is a privacy-conscious personal finance app for iPhone and iPad from JCW Digital Ltd (JCW Solutions), built around reliable financial records that stay under your control.", "freeday"),
+     "Freeday works out the day your savings could pay for your life, from your own spending, and shows what brings it closer. For iPhone and iPad. No account, no tracking.", "freeday"),
     ("freeday-privacy.html", "freeday/privacy/index.html", "Freeday Privacy Policy — JCW Solutions",
-     "How the Freeday app handles your financial data, including data shared from Apple Wallet through FinanceKit.", "freeday"),
+     "How the Freeday app handles your financial data, including what stays on your devices and what Dawn sees.", "freeday"),
     ("freeday-terms.html", "freeday/terms/index.html", "Freeday Terms of Use — JCW Solutions",
      "The terms for using the Freeday app from JCW Digital Ltd.", "freeday"),
     ("freeday-support.html", "freeday/support/index.html", "Freeday Support — JCW Solutions",
@@ -112,6 +112,10 @@ def render(fragment, title, desc, active, path):
     if missing:
         sys.exit(f"{fragment}: unknown placeholders {missing}")
     canonical = C.SITE_URL + "/" + path.replace("index.html", "")
+    share = "" if active != "freeday" else (
+        f'<meta property="og:image" content="{C.SITE_URL}/assets/freeday-share.png">\n'
+        '<meta property="og:image:alt" content="Freeday on an iPhone: the day work becomes optional">\n'
+        '<meta name="twitter:card" content="summary_large_image">\n')
     return f'''<!doctype html>
 <html lang="en-GB">
 <head>
@@ -124,7 +128,7 @@ def render(fragment, title, desc, active, path):
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="JCW Solutions (JCW Digital Ltd)">
+{share}<meta property="og:site_name" content="JCW Solutions (JCW Digital Ltd)">
 {ORG_LD}<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
