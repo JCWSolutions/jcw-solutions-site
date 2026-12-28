@@ -167,6 +167,7 @@ section:not(.alt) .product { background: var(--bg-alt); box-shadow: none; }
 .product .links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; margin-top: auto; padding-top: 6px; }
 .status { font-size: 13px; color: var(--text-2); }
 .app-icon { width: 64px; height: 64px; border-radius: 22.5%; box-shadow: 0 0 0 0.5px var(--line-strong); flex: none; }
+picture:has(> .app-icon) { flex: none; }
 .app-icon.lg { width: 108px; height: 108px; }
 .app-icon.placeholder { display: grid; place-items: center; background: linear-gradient(160deg, #e9e9ee, #d6d6dc); color: #6e6e73; font-weight: 600; font-size: 26px; }
 @media (prefers-color-scheme: dark) { .app-icon.placeholder { background: linear-gradient(160deg, #3a3a3c, #2c2c2e); color: #a1a1a6; } }
